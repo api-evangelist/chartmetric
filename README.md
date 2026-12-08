@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Chartmetric provides music data intelligence for artists, labels, and industry teams, offering analytics on streaming, social media, and radio performance across platforms such as Spotify, Apple Music, YouTube, TikTok, Instagram, and SoundCloud. The platform aggregates audience demographics, chart rankings, and trend insights, enabling users to track artist growth, discover market opportunities, and make data‑driven decisions. Its REST API gives programmatic access to this rich dataset, supporting unified search and detailed metadata retrieval for tracks, albums, playlists, and charts.
+Chartmetric provides music data intelligence for artists, labels, managers and industry professionals. Its platform aggregates streaming, social and radio metrics from over 40 services including Spotify, Apple Music, YouTube, TikTok and Instagram. The REST API offers access to catalog data, charts, audience demographics, playlist tracking and a unified search across artists, tracks, albums and playlists, enabling data‑driven decisions in music marketing and talent management.
 
 **Areas:** Music · Analytics · Artist Intelligence · Streaming · Charts
 
@@ -162,6 +162,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [API reference](https://apidocs.chartmetric.com/reference)
 - [Pricing](https://chartmetric.com/pricing)
 - [Sign up](https://platform.chartmetric.com/signup)
+- [Support](https://help.chartmetric.com/)
 - [Blog](https://hmc.chartmetric.com/feed)
 - [Terms of service](https://chartmetric.com/terms-of-service)
 - [Privacy policy](https://chartmetric.com/privacy-policy)
