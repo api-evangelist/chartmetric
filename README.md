@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Chartmetric is a music analytics and artist-intelligence platform. Its REST API exposes the company's catalog of artists, tracks, albums, playlists, and charts along with cross-platform streaming, social, and radio statistics across Spotify, Apple Music, YouTube, TikTok, Instagram, and more, plus a unified search endpoint.
+Chartmetric provides music data intelligence for artists, labels, and industry teams, offering analytics on streaming, social media, and radio performance across platforms such as Spotify, Apple Music, YouTube, TikTok, Instagram, and SoundCloud. The platform aggregates audience demographics, chart rankings, and trend insights, enabling users to track artist growth, discover market opportunities, and make data‑driven decisions. Its REST API gives programmatic access to this rich dataset, supporting unified search and detailed metadata retrieval for tracks, albums, playlists, and charts.
 
 **Areas:** Music · Analytics · Artist Intelligence · Streaming · Charts
 
@@ -72,15 +72,25 @@ Chartmetric is a music analytics and artist-intelligence platform. Its REST API 
 
 Everything profiled for Chartmetric is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/chartmetric/](https://apis.io/providers/chartmetric/)** — or go straight to one of the APIs or properties below.
 
-### APIs (7)
+### APIs (17)
 
-- [Chartmetric Albums API](https://apis.io/apis/chartmetric/chartmetric-albums-api/) — Album metadata, tracks, followers, charts, and placements.
-- [Chartmetric Artists API](https://apis.io/apis/chartmetric/chartmetric-artists-api/) — Artist metadata, stats, related artists, and placements.
-- [Chartmetric Authentication API](https://apis.io/apis/chartmetric/chartmetric-authentication-api/) — Exchange a refresh token for a short-lived access token.
 - [Chartmetric Charts API](https://apis.io/apis/chartmetric/chartmetric-charts-api/) — Platform chart rankings and Chartmetric Score (cm-score).
-- [Chartmetric Playlists API](https://apis.io/apis/chartmetric/chartmetric-playlists-api/) — Playlist metadata, track listings, snapshots, and evolution.
 - [Chartmetric Search API](https://apis.io/apis/chartmetric/chartmetric-search-api/) — Unified entity search.
-- [Chartmetric Tracks API](https://apis.io/apis/chartmetric/chartmetric-tracks-api/) — Track metadata, stats, charts, and playlist placements.
+- [Chartmetric Album API](https://apis.io/apis/chartmetric/chartmetric-album-api/) — Albums, EPs and singles as released on streaming platforms, identified by a Chartmetric album ID. Endpoints cover album metadata, cross-platform ID lookup,…
+- [Chartmetric Artist API](https://apis.io/apis/chartmetric/chartmetric-artist-api/) — Artists, the core entity in Chartmetric, identified by a Chartmetric artist ID. Endpoints cover metadata and platform URLs, cross-platform ID lookup, fan…
+- [Chartmetric Brand API](https://apis.io/apis/chartmetric/chartmetric-brand-api/) — Brands tracked for sponsorship and partnership research. Endpoints list brand names, filter brands by interest category, and return the details of a single…
+- [Chartmetric City API](https://apis.io/apis/chartmetric/chartmetric-city-api/) — Cities used for geographic breakdowns of audience and consumption data. Endpoints list the cities of a country and return the top artists or tracks in a…
+- [Chartmetric Country API](https://apis.io/apis/chartmetric/chartmetric-country-api/) — Country-level rankings. Endpoints return artist rankings for a country, broken down by area, ranking type and sub-area.
+- [Chartmetric Curator API](https://apis.io/apis/chartmetric/chartmetric-curator-api/) — Playlist curators — the editorial and user accounts that own playlists on Spotify, Apple Music, Amazon, Deezer, YouTube and iTunes. Endpoints list curators…
+- [Chartmetric Event API](https://apis.io/apis/chartmetric/chartmetric-event-api/) — Live events tied to a venue. Endpoints return the events scheduled at a given venue.
+- [Chartmetric Festival API](https://apis.io/apis/chartmetric/chartmetric-festival-api/) — Music festivals tracked by Chartmetric. Endpoints return the list of festivals.
+- [Chartmetric Genre API](https://apis.io/apis/chartmetric/chartmetric-genre-api/) — Chartmetric's genre taxonomy, used to filter artists, tracks and charts. Endpoints list all genres and return a single genre by ID.
+- [Chartmetric Playlist API](https://apis.io/apis/chartmetric/chartmetric-playlist-api/) — Playlists across Spotify, Apple Music, Amazon, Deezer, YouTube, iTunes and SoundCloud. Endpoints list playlists per platform and return playlist metadata,…
+- [Chartmetric Radio API](https://apis.io/apis/chartmetric/chartmetric-radio-api/) — Radio airplay data for artists and tracks. Endpoints return airplay time series, total airplay counts overall, by entity and by broadcast market, and the…
+- [Chartmetric SNS API](https://apis.io/apis/chartmetric/chartmetric-sns-api/) — Deep social data for the social accounts linked to Chartmetric entities. Endpoints return post-level performance, such as the top Instagram posts and reels…
+- [Chartmetric Token API](https://apis.io/apis/chartmetric/chartmetric-token-api/) — Authentication. Exchange your refresh token for a short-lived access token, which must be sent as a bearer token on every other request.
+- [Chartmetric Track API](https://apis.io/apis/chartmetric/chartmetric-track-api/) — Tracks (recordings), identified by a Chartmetric track ID or a platform ID such as an ISRC or Spotify ID. Endpoints cover track metadata, cross-platform ID…
+- [Chartmetric Venue API](https://apis.io/apis/chartmetric/chartmetric-venue-api/) — Venues used for live-event and touring data. Endpoints return the list of venues.
 
 ### Published properties
 
@@ -110,6 +120,12 @@ Postman and Open Collection request collections.
 - [Chartmetric Albums Playlists API](https://apis.io/collections/chartmetric/open-chartmetric-playlists-api/)
 - [Chartmetric Albums Search API](https://apis.io/collections/chartmetric/open-chartmetric-search-api/)
 - [Chartmetric Albums Tracks API](https://apis.io/collections/chartmetric/open-chartmetric-tracks-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Chartmetric API Rules](https://apis.io/rules/chartmetric/chartmetric-rules/)
 
 #### Security (2)
 
@@ -142,23 +158,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.chartmetric.com)
 - [Documentation](https://apidocs.chartmetric.com/)
+- [Getting started](https://apidocs.chartmetric.com/index)
+- [API reference](https://apidocs.chartmetric.com/reference)
+- [Pricing](https://chartmetric.com/pricing)
+- [Sign up](https://platform.chartmetric.com/signup)
 - [Blog](https://hmc.chartmetric.com/feed)
+- [Terms of service](https://chartmetric.com/terms-of-service)
+- [Privacy policy](https://chartmetric.com/privacy-policy)
 - [GitHub](https://github.com/chartmetric)
+- [Status](https://status.chartmetric.com/)
 
 ## API Evangelist rating
 
-**Kin Score 27.8** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 31.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 68.3 |
-| Contract quality | 51.4 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Discoverability | 75.0 |
+| Contract quality | 58.8 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 50.6** — agent-ready (gated down from agent-native)
+**Agent readiness 49.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -183,8 +206,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/chartmetric/](https://apis.io/providers/chartmetric/).
 
